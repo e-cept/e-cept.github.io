@@ -33,4 +33,8 @@ KARUDO_IMAGES("water", {
     "w_sprite" : { "main" : "w_sprite_main.webp","brd" : "figure/w_sprite_256x256.gif" },//捨て傘の付喪神
     "w_glacier" : { "main" : "w_glacier_main.webp", "brd" : "figure/w_glacier_256x256.gif" },//氷河の守り手
     "w_bojanoy": { "main": "w_bojanoy_main.webp", "brd": "figure/w_bojanoy_256x256.gif" },//淵の翁
+    "w_slime": { "main": "w_slime_main.webp", "brd": "figure/w_slime_256x256.gif" },//透き身の粘塊
+    "w_bogogre": { "main": "w_bogogre_main.webp", "brd": "figure/w_bogogre_256x256.gif"  },//弱者喰らいの沼鬼
+    "w_orbdragon": { "main": "w_orbdragon_main.webp", "brd": "figure/w_orbdragon_256x256.gif"},//宝珠の水竜
+    "w_tideking": { "main": "w_tideking_main.webp", "brd": "figure/w_tideking_256x256.gif" },//潮冠の王    
 });

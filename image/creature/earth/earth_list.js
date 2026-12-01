@@ -33,4 +33,8 @@ KARUDO_IMAGES("earth", {
     "e_golem" : { "main" : "e_golem_main.webp", "brd" : "figure/e_golem_256x256.gif", h:110 },//土くれゴーレム
     "e_mandrake" : { "main" : "e_mandrake_main.webp", "brd" : "figure/e_mandrake_256x256.gif" },//悲鳴草
     "e_darkelf" : { "main" : "e_darkelf_main.webp", "brd" : "figure/e_darkelf_256x256.gif" },//冥森の森人
+    "e_coati": { "main": "e_coati_main.webp", "brd": "figure/e_coati_256x256.gif" },//群れなす縞尾熊
+    "e_vampire": { "main": "e_vampire_main.webp", "brd": "figure/e_vampire_256x256.gif" },//紅月の夜伯
+    "e_dwarf": { "main": "e_dwarf_main.webp", "brd": "figure/e_dwarf_256x256.gif" },//地下蔵の小人
+    "e_rockking": { "main": "e_rockking_main.webp", "brd": "figure/e_rockking_256x256.gif" },//岩冠の王
 });

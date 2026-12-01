@@ -7,6 +7,7 @@
 //   });
 // ファイル名は大文字と小文字を区別します(GitHub Pages など)。このファイルと同じフォルダに画像を置きます。
 KARUDO_IMAGES("multi", {
+    "x_esceptia": { "main": "x_esceptia_main.webp", "brd": "figure/x_esceptia_256x256.gif" },//エセプティア
     "d_chimera" : { "main" : "d_chimera_main.webp", "brd" : "figure/d_chimera_256x256.gif" },//双星のキメラ
     "d_wings" : { "main" : "d_wings_main.webp", "brd" : "figure/d_wings_256x256.gif" },//焔風の双翼
     "d_mudsnake" : { "main" : "d_mudsnake_main.webp", "brd" : "figure/d_mudsnake_256x256.gif" },//滝壺の岩鬼

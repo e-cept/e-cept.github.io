@@ -35,4 +35,8 @@ KARUDO_IMAGES("fire", {
     "f_sentinel" : { "main" : "f_sentinel_main.webp", "brd" : "figure/f_sentinel_256x256.gif" },//熔鉄の番兵
     "f_egg" : { "main" : "f_egg_main.webp", "brd" : "figure/f_egg_256x256.gif",h:80 },//残り火の卵
     "f_pillarflame": { "main": "f_pillarflame_main.webp", "brd": "figure/f_pillarflame_256x256.gif" },//祠焦がしの火柱
+    "f_bonepriest": { "main": "f_bonepriest_main.webp", "brd": "figure/f_bonepriest_256x256.gif" },//竜骨の祈祷師
+    "f_wisp": { "main": "f_wisp_main.webp", "brd": "figure/f_wisp_256x256.gif"  },//墳墓の燐霊
+    "f_sown": { "main": "f_sown_main.webp", "brd": "figure/f_sown_256x256.gif" },//撒かれた者
+    "f_flameking": { "main": "f_flameking_main.webp", "brd": "figure/f_flameking_256x256.gif" },//炎冠の王
 });

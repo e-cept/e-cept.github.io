@@ -33,4 +33,8 @@ KARUDO_IMAGES("wind", {
     "a_gale" : { "main" : "a_gale_main.webp", "brd" : "figure/a_gale_256x256.gif" },//疾走の風狼
     "a_reclaim" : { "main" : "a_reclaim_main.webp", "brd" : "figure/a_reclaim_256x256.gif" },//還り羽の風車
     "a_shouki" : { "main" : "a_shouki_main.webp", "brd" : "figure/a_shouki_256x256.gif" },//宵闇の嘯鬼
+    "a_powder": { "main": "a_powder_main.webp", "brd": "figure/a_powder_256x256.gif",h:50 },//粉喰らい
+    "a_monk": { "main": "a_monk_main.webp", "brd": "figure/a_monk_256x256.gif" },//風跳びの拳聖
+    "a_antlion": { "main": "a_antlion_main.webp", "brd": "figure/a_antlion_256x256.gif" },//還り来る詩人
+    "a_stormking": { "main": "a_stormking_main.webp", "brd": "figure/a_stormking_256x256.gif" },//嵐冠の王
 });
