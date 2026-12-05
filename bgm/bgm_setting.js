@@ -18,11 +18,13 @@ KARUDO_BGM({
   // "deck":  { "title": "デッキエディタ", "file": "deck.mp3" },
   // "lobby": { "title": "対戦の部屋",     "file": "lobby.mp3" },
   "main": [
-    { "title": "Ancient Stillness", "file": "main/main01.mp3" }
+    { "title": "Ancient Stillness", "file": "main/main01.mp3",
+      "climax": { "title": "昇る弦の合図", "file": "main/climax01.mp3" }
+    }
     // , { "title": "対戦中の曲2", "file": "main/main02.mp3",
     //     "climax": { "title": "クライマックス2", "file": "main/climax02.mp3" } }
   ],
   "battle": [
-    { "title": "昇龍の鼓動", "file": "battle/battle.mp3" }
+    { "title": "昇龍の鼓動", "file": "battle/battle1.mp3" },
   ]
 });
