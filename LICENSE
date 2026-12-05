@@ -1,11 +1,11 @@
-アルカエセプト ソースコード利用条件
+レクスエクサ ソースコード利用条件
 Copyright (c) 2026 waka
 
 この利用条件は、本リポジトリに含まれるソースコード(プログラム・ゲームのルールとカードのデータ・文章・画面の部品)に適用されます。
 画像・フィギュア・音楽などの素材には適用されません。素材の利用条件は ASSET_LICENSE.md を参照してください。
 
 1. 遊ぶこと
-   公式の場所(https://e-cept.github.io/)で、本作品を無料で遊べます。
+   公式の場所(https://rexexer-jp.github.io/)で、本作品を無料で遊べます。
 
 2. 読むこと・手元での改造
    ソースコードは、読むこと、および個人の学習のために自分の手元で改造して試すことができます。
@@ -13,7 +13,7 @@ Copyright (c) 2026 waka
 3. 許可が要ること
    次のことは、作者の書面(GitHub の Issues を含む)による許可がない限り、できません。
    - ソースコードや本作品の全部または一部を、改造の有無を問わず再配布・公開すること(写し・改造版・別のサイトへの設置を含む)
-   - 「アルカエセプト」の名前、および本作品のルール・カードのデータ・文章を、別の作品やサービスで使うこと
+   - 「レクスエクサ」の名前、および本作品のルール・カードのデータ・文章を、別の作品やサービスで使うこと
 
 4. 禁止すること
    - 本作品またはその一部を販売すること、有料のサービスや広告・課金を伴う形で利用すること
@@ -31,14 +31,14 @@ Copyright (c) 2026 waka
 
 ----------------------------------------------------------------------
 
-ARCAECEPT Source Code Terms of Use (English translation for reference)
+REXEXER Source Code Terms of Use (English translation for reference)
 Copyright (c) 2026 waka
 
 These terms apply to the source code in this repository (programs, game rules and card data, texts, and UI parts).
 They do not apply to assets such as images, figures, and music. See ASSET_LICENSE.md for assets.
 
 1. Playing
-   You may play this work for free at the official site (https://e-cept.github.io/).
+   You may play this work for free at the official site (https://rexexer-jp.github.io/).
 
 2. Reading and local modification
    You may read the source code and modify it locally on your own machine for personal learning.
@@ -46,7 +46,7 @@ They do not apply to assets such as images, figures, and music. See ASSET_LICENS
 3. Permission required
    Without the author's written permission (including via GitHub Issues), you may not:
    - redistribute or publish all or part of the source code or this work, modified or not (including copies, modified versions, and hosting on other sites);
-   - use the name "ARCAECEPT" (アルカエセプト), or the rules, card data, or texts of this work, in another work or service.
+   - use the name "REXEXER" (レクスエクサ), or the rules, card data, or texts of this work, in another work or service.
 
 4. Prohibited
    - Selling this work or any part of it, or using it in a paid service or with advertising or in-app purchases.

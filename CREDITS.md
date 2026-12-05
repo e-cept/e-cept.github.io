@@ -2,8 +2,8 @@
 
 ## 作品
 
-- アルカエセプト(ARCAECEPT)© 2026 waka & Claude (Anthropic)
-- 公式: https://e-cept.github.io/
+- レクスエクサ(REXEXER)© 2026 waka & Claude (Anthropic)
+- 公式: https://rexexer-jp.github.io/
 
 ## Music
 
